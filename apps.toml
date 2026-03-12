@@ -1,0 +1,45 @@
+# ReVanced — APKMirror download config.
+# org/repo: slugs from the APKMirror URL: apkmirror.com/apk/<org>/<repo>/
+# Leave org/repo empty if the app is not available on APKMirror.
+# arch: arm64-v8a | armeabi-v7a | x86 | x86_64 | universal
+# Edit freely — no rebuild needed. Changes take effect on next launch.
+
+[apps."com.google.android.apps.photos"]
+org  = "google-inc"
+repo = "photos"
+arch = "arm64-v8a"
+
+[apps."com.google.android.youtube"]
+org  = "google-inc"
+repo = "youtube"
+arch = "arm64-v8a"
+
+[apps."com.google.android.apps.youtube.music"]
+org  = "google-inc"
+repo = "youtube-music"
+arch = "arm64-v8a"
+
+[apps."com.reddit.frontpage"]
+org  = "redditinc"
+repo = "reddit"
+arch = "arm64-v8a"
+
+[apps."com.twitter.android"]
+org  = "twitter-inc"
+repo = "twitter"
+arch = "arm64-v8a"
+
+[apps."tv.twitch.android.app"]
+org  = "twitch-interactive-inc"
+repo = "twitch"
+arch = "arm64-v8a"
+
+[apps."com.spotify.music"]
+org  = ""
+repo = ""
+arch = "arm64-v8a"
+
+[apps."com.instagram.android"]
+org  = ""
+repo = ""
+arch = "arm64-v8a"

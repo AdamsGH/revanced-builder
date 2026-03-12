@@ -1,0 +1,3 @@
+target/
+apks/*.apk
+apks/output/
